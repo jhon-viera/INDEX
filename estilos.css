@@ -1553,3 +1553,23 @@ body > .subtitulo-solo {
     .oferta-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding: 0 12px; }
     .sello-descuento { width: 56px; height: 56px; font-size: 0.95rem; }
 }
+
+/* 20. ESTILO BLACK FRIDAY */
+.barra-oferta {
+    background: #0b080d;
+    border-bottom: 2px solid #ffd428;
+}
+.oferta-dia {
+    background: radial-gradient(circle at 15% 10%, #3c2c08 0, transparent 45%),
+                radial-gradient(circle at 90% 60%, #46082c 0, transparent 45%),
+                #0b080d;
+    border: 2px solid #ffd428;
+}
+.oferta-dia .titulo {
+    font-family: var(--f-texto);
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    font-size: clamp(2.6rem, 7vw, 4.2rem);
+}
+.bf-amarillo { color: #ffd428; }
