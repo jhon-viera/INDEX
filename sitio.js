@@ -67,7 +67,20 @@
             aviso.hidden = true;
             try { sessionStorage.setItem('avisoGrados', '1'); } catch (e) {}
         };
-        if (!visto) setTimeout(function () { aviso.hidden = false; }, 4000);
+        var intro = document.getElementById('intro');
+        if (!visto) {
+            if (!intro) setTimeout(function () { aviso.hidden = false; }, 4000);
+            else {
+                // con la animación de entrada: el aviso sale cuando la persona ya pasó la animación
+                var esperar = function () {
+                    if (window.scrollY > intro.offsetTop + intro.offsetHeight - window.innerHeight * 0.5) {
+                        window.removeEventListener('scroll', esperar);
+                        setTimeout(function () { aviso.hidden = false; }, 2500);
+                    }
+                };
+                window.addEventListener('scroll', esperar, { passive: true });
+            }
+        }
         aviso.addEventListener('click', function (e) {
             if (e.target === aviso || e.target.closest('.aviso-cerrar') || e.target.closest('.aviso-ver') || e.target.closest('.btn-pedido')) cerrar();
         });
