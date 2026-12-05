@@ -25,6 +25,42 @@
         menu.scrollLeft = activo.offsetLeft - menu.offsetLeft - (menu.clientWidth - activo.offsetWidth) / 2;
     }
 
+    // 1c. Entrega inmediata: se muestran los primeros 8 y un botón para ver todos
+    var inm = document.getElementById('entrega-inmediata');
+    var tarjetasInm = inm ? inm.querySelectorAll('.producto-card') : [];
+    var VISIBLES = 8;
+    if (tarjetasInm.length > VISIBLES + 2) {
+        tarjetasInm.forEach(function (t, i) { if (i >= VISIBLES) t.classList.add('extra-inmediata'); });
+        // un grupo que queda sin nada visible se esconde completo, con su título
+        inm.querySelectorAll('.galeria').forEach(function (g) {
+            if (!g.querySelector('.producto-card:not(.extra-inmediata)')) {
+                g.classList.add('extra-inmediata');
+                var tit = g.previousElementSibling;
+                if (tit && tit.classList.contains('subtitulo-inmediata')) tit.classList.add('extra-inmediata');
+            }
+        });
+        inm.classList.add('recogida');
+        var caja = document.createElement('div');
+        caja.className = 'ver-todos';
+        var boton = document.createElement('button');
+        boton.type = 'button';
+        boton.className = 'btn-secundario';
+        boton.setAttribute('aria-expanded', 'false');
+        var textoVer = 'Ver los ' + tarjetasInm.length + ' productos';
+        boton.textContent = textoVer;
+        boton.addEventListener('click', function () {
+            var abrir = inm.classList.contains('recogida');
+            inm.classList.toggle('recogida', !abrir);
+            boton.setAttribute('aria-expanded', abrir ? 'true' : 'false');
+            boton.textContent = abrir ? 'Ver menos' : textoVer;
+            if (!abrir) inm.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+        caja.appendChild(boton);
+        inm.appendChild(caja);
+        // si alguien llega con un enlace a un producto escondido, se abre todo
+        if (location.hash && inm.querySelector(location.hash + '.extra-inmediata')) boton.click();
+    }
+
     // 2. Videos: solo se reproducen cuando están en pantalla (ahorra datos)
     var videos = document.querySelectorAll('video[data-autoplay]');
     if ('IntersectionObserver' in window && videos.length) {

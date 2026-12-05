@@ -11,7 +11,7 @@
     var cv = sec.querySelector('canvas'), ctx = cv.getContext('2d');
     var pegado = sec.querySelector('.intro-pegado');
     var cierre = sec.querySelector('.intro-cierre');
-    var logo = new Image(); logo.src = 'img/logo.jpeg';
+    var logo = new Image(); logo.src = 'img/logo-chico.webp';
     var FOTOS = [1, 2, 3, 4].map(function (n) { var im = new Image(); im.src = 'img/intro/foto-' + n + '.jpg'; return im; });
     if (document.fonts && document.fonts.load) {
         document.fonts.load('800 30px "Sour Gummy"'); document.fonts.load('800 16px Nunito');

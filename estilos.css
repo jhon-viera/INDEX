@@ -514,6 +514,12 @@ h3 { font-family: var(--f-texto); }
 }
 .subtitulo-inmediata i { display: none; }
 
+/* recogida: solo los primeros 8 hasta tocar "Ver los N productos" (lo hace sitio.js) */
+.seccion-inmediata.recogida .extra-inmediata { display: none; }
+.ver-todos { display: flex; justify-content: center; padding: 0 var(--gutter) 40px; }
+.ver-todos .btn-secundario { background: #fff; cursor: pointer; font-size: 1rem; padding: 14px 28px; }
+.ver-todos .btn-secundario:hover { background: var(--uva); }
+
 /* 11. INICIO: ENTREGAS RECIENTES
    ========================================= */
 .seccion-galeria { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--gutter); }
