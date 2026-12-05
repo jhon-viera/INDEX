@@ -899,3 +899,111 @@ h3 { font-family: var(--f-texto); }
     *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
     .intro { display: none; }
 }
+
+/* 22. MODO DICIEMBRE
+   ========================================= */
+.barra-navidad {
+    background: repeating-linear-gradient(135deg, #b3122e 0 26px, #c41c34 26px 52px);
+    border-bottom: 3px solid #1a7a4c;
+}
+.barra-navidad i, .barra-navidad strong { color: #ffe7a3; }
+
+.navidad {
+    max-width: calc(var(--ancho) + 2 * var(--gutter, 20px));
+    margin: 48px auto 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+    align-items: center;
+    padding: 40px;
+    border-radius: var(--r-xl, 32px);
+    color: #fff;
+    background:
+        radial-gradient(circle at 10% 10%, rgba(255, 255, 255, 0.12) 0 2px, transparent 3px) 0 0 / 46px 46px,
+        linear-gradient(135deg, #8e0f26, #b3122e 55%, #0f5a3a);
+    box-shadow: var(--sombra-hover);
+}
+.navidad h2 {
+    color: #fff;
+    font-size: clamp(2rem, 4.5vw, 3rem);
+    margin: 10px 0 14px;
+}
+.navidad h2 em { color: #ffd36e; font-style: italic; }
+.navidad-texto p { color: #ffe9ee; font-size: 1.05rem; margin-bottom: 22px; }
+.etiqueta-navidad { background: #ffd36e; color: #5a0a18; }
+
+.navidad-amigo {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 24px;
+    padding: 22px;
+}
+.navidad-amigo h3 { color: #fff; font-size: 1.3rem; margin-bottom: 14px; }
+.navidad-amigo h3 i { color: #ffd36e; margin-right: 6px; }
+.amigo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.amigo-card {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 14px 16px;
+    border-radius: 18px;
+    background: #fff;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+.amigo-card:hover { transform: translateY(-3px); }
+.amigo-precio { font-family: var(--f-titulo); font-size: 1.6rem; font-weight: 800; color: #b3122e; }
+.amigo-nombre { font-size: 0.9rem; font-weight: 700; color: var(--tinta); }
+.amigo-ver { display: inline-block; margin-top: 14px; color: #ffe7a3; font-weight: 800; }
+.navidad .btn-pedido.btn-grande { width: auto; }
+
+/* nieve que cae (decorativa, no bloquea clics) */
+.nieve { position: fixed; inset: 0; pointer-events: none; z-index: 1200; overflow: hidden; }
+.nieve i {
+    position: absolute;
+    top: -12px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #fff;
+    opacity: 0.75;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.15);
+    animation: nevar linear infinite;
+}
+.nieve i:nth-child(1) { left: 0%; animation-duration: 7s; animation-delay: -0s; transform: scale(0.5); }
+.nieve i:nth-child(2) { left: 41%; animation-duration: 14s; animation-delay: -5s; transform: scale(0.8); }
+.nieve i:nth-child(3) { left: 82%; animation-duration: 12s; animation-delay: -10s; transform: scale(0.5); }
+.nieve i:nth-child(4) { left: 23%; animation-duration: 10s; animation-delay: -4s; transform: scale(0.8); }
+.nieve i:nth-child(5) { left: 64%; animation-duration: 8s; animation-delay: -9s; transform: scale(0.5); }
+.nieve i:nth-child(6) { left: 5%; animation-duration: 15s; animation-delay: -3s; transform: scale(0.8); }
+.nieve i:nth-child(7) { left: 46%; animation-duration: 13s; animation-delay: -8s; transform: scale(0.5); }
+.nieve i:nth-child(8) { left: 87%; animation-duration: 11s; animation-delay: -2s; transform: scale(0.8); }
+.nieve i:nth-child(9) { left: 28%; animation-duration: 9s; animation-delay: -7s; transform: scale(0.5); }
+.nieve i:nth-child(10) { left: 69%; animation-duration: 7s; animation-delay: -1s; transform: scale(0.8); }
+.nieve i:nth-child(11) { left: 10%; animation-duration: 14s; animation-delay: -6s; transform: scale(0.5); }
+.nieve i:nth-child(12) { left: 51%; animation-duration: 12s; animation-delay: -0s; transform: scale(0.8); }
+.nieve i:nth-child(13) { left: 92%; animation-duration: 10s; animation-delay: -5s; transform: scale(0.5); }
+.nieve i:nth-child(14) { left: 33%; animation-duration: 8s; animation-delay: -10s; transform: scale(0.8); }
+.nieve i:nth-child(15) { left: 74%; animation-duration: 15s; animation-delay: -4s; transform: scale(0.5); }
+.nieve i:nth-child(16) { left: 15%; animation-duration: 13s; animation-delay: -9s; transform: scale(0.8); }
+.nieve i:nth-child(17) { left: 56%; animation-duration: 11s; animation-delay: -3s; transform: scale(0.5); }
+.nieve i:nth-child(18) { left: 97%; animation-duration: 9s; animation-delay: -8s; transform: scale(0.8); }
+.nieve i:nth-child(19) { left: 38%; animation-duration: 7s; animation-delay: -2s; transform: scale(0.5); }
+.nieve i:nth-child(20) { left: 79%; animation-duration: 14s; animation-delay: -7s; transform: scale(0.8); }
+.nieve i:nth-child(21) { left: 20%; animation-duration: 12s; animation-delay: -1s; transform: scale(0.5); }
+.nieve i:nth-child(22) { left: 61%; animation-duration: 10s; animation-delay: -6s; transform: scale(0.8); }
+.nieve i:nth-child(23) { left: 2%; animation-duration: 8s; animation-delay: -0s; transform: scale(0.5); }
+.nieve i:nth-child(24) { left: 43%; animation-duration: 15s; animation-delay: -5s; transform: scale(0.8); }
+
+@keyframes nevar {
+    0% { transform: translate(0, -20px); }
+    50% { transform: translate(18px, 50vh); }
+    100% { transform: translate(-10px, 105vh); }
+}
+
+@media (max-width: 800px) {
+    .navidad { grid-template-columns: 1fr; gap: 24px; padding: 32px var(--gutter, 20px) 24px; text-align: left; }
+    .navidad .btn-pedido.btn-grande { width: 100%; }
+    .navidad-amigo { text-align: left; }
+    .nieve i:nth-child(n+13) { display: none; }
+}

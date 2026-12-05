@@ -104,10 +104,10 @@
     var aviso = document.getElementById('avisoPromo');
     if (aviso) {
         var visto = false;
-        try { visto = sessionStorage.getItem('avisoGrados') === '1'; } catch (e) {}
+        try { visto = sessionStorage.getItem('avisoNavidad') === '1'; } catch (e) {}
         var cerrar = function () {
             aviso.hidden = true;
-            try { sessionStorage.setItem('avisoGrados', '1'); } catch (e) {}
+            try { sessionStorage.setItem('avisoNavidad', '1'); } catch (e) {}
         };
         var intro = document.getElementById('intro');
         if (!visto) {
