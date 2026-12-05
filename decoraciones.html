@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Bouquets de globos, globos personalizados y decoraciones para celebraciones en Mediacanoa, Yotoco (Valle del Cauca).">
-    <meta name="theme-color" content="#4b2569">
+    <meta name="theme-color" content="#2a1145">
     <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
     <link rel="icon" type="image/png" sizes="192x192" href="img/icono-192.png">
     <link rel="apple-touch-icon" href="img/icono-180.png">
@@ -20,8 +20,8 @@
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <title>Decoraciones con globos para eventos | Dulce Antojo</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="fuentes/sour-gummy.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fuentes/nunito.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="estilos.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <!-- Google Analytics -->
@@ -33,7 +33,7 @@
         gtag('config', 'G-75ZVT92NVH');
     </script>
 </head>
-<body>
+<body data-cat="decoraciones">
 
     <a class="barra-promo barra-oferta" href="https://wa.me/573147767322?text=Hola%21%20Quiero%20los%20tr%C3%ADos%20corporales%20del%20Black%20Friday.%20%C2%BFQu%C3%A9%20aromas%20tienen%3F" target="_blank" rel="noopener">
         <i class="fas fa-bolt"></i> <strong>¡Llegó el día! Black Friday es hoy:</strong> tríos corporales desde $30.000. <span>¡Pide el tuyo!</span>
@@ -54,15 +54,12 @@
     </div>
 </nav>
 
-    <header class="hero hero-banda" style="--hero-img: url('img/decoracion/DECORACION 2.jpg');">
-        <div class="hero-content">
-            <span class="etiqueta">Para tus eventos</span>
-            <h1>Decoraciones</h1>
-            <p class="hero-texto">Magia y color para tus celebraciones</p>
+    <header class="cabecera">
+        <div class="cabecera-caja">
+            <h1>Decoraciones y globos</h1>
+            <p>Globos, arreglos y cajas decoradas para cumpleaños, aniversarios y fechas especiales. Pide con dos días de anticipación.</p>
         </div>
     </header>
-
-    
 
     <section class="galeria">
         
@@ -225,15 +222,29 @@
 
 
 <footer class="pie">
-    <p class="pie-marca">Dulce Antojo</p>
-    <p>Desayunos, detalles y decoraciones hechos con el corazón</p>
-    <div class="pie-redes">
-        <a href="https://wa.me/573147767322" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-        <a href="https://www.instagram.com/dulce._.antojo00/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-        <a href="https://www.tiktok.com/@dulce.antojo897" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+    <div class="pie-contenido">
+        <div class="pie-bloque">
+            <a class="pie-logo" href="index.html"><img src="img/logo.jpeg" alt="" width="52" height="52" loading="lazy"><span class="pie-marca">Dulce Antojo</span></a>
+            <p>Desayunos sorpresa, detalles y decoraciones hechos a mano en Mediacanoa, Yotoco.</p>
+        </div>
+        <div class="pie-bloque">
+            <h3>Pedidos</h3>
+            <a href="https://wa.me/573147767322" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> 314 776 7322</a>
+            <p>Barrio Hernando García, diagonal a la Farmacia Medisalud. Mediacanoa, Yotoco, Valle del Cauca.</p>
+        </div>
+        <div class="pie-bloque">
+            <h3>Síguenos</h3>
+            <div class="pie-redes">
+                <a href="https://wa.me/573147767322" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://www.instagram.com/dulce._.antojo00/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@dulce.antojo897" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
     </div>
-    <p class="pie-copy">&copy; 2026 Dulce Antojo</p>
-    <p class="pie-privacidad">Usamos Google Analytics para saber cuántas personas visitan la página, a qué hora y desde qué ciudad. No guardamos tu nombre ni tu número.</p>
+    <div class="pie-legal">
+        <p class="pie-copy">&copy; 2026 Dulce Antojo</p>
+        <p class="pie-privacidad">Usamos Google Analytics para saber cuántas personas visitan la página, a qué hora y desde qué ciudad. No guardamos tu nombre ni tu número.</p>
+    </div>
 </footer>
 
     <!-- Modal con estructura completa, contenedor y protección de marca de agua -->
@@ -247,10 +258,9 @@
 
     <!-- Botón flotante de WhatsApp -->
     <a href="https://wa.me/573147767322?text=Hola!%20Deseo%20más%20información%20sobre%20tus%20decoraciones" 
-   class="whatsapp-float" 
+   class="whatsapp-float" aria-label="Escríbenos por WhatsApp" 
    target="_blank">
     <i class="fab fa-whatsapp"></i>
-    <span class="tooltip-whatsapp">¡Pide aquí! ✿</span>
 </a>
     
     <script>

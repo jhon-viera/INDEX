@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Desayunos sorpresa, cajas de regalo, ramos, peluches, lociones y decoraciones para toda ocasión. Entrega inmediata y domicilios en Mediacanoa, Yotoco (Valle del Cauca). Pide por WhatsApp.">
-    <meta name="theme-color" content="#4b2569">
+    <meta name="theme-color" content="#2a1145">
     <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
     <link rel="icon" type="image/png" sizes="192x192" href="img/icono-192.png">
     <link rel="apple-touch-icon" href="img/icono-180.png">
@@ -20,8 +20,8 @@
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <title>Dulce Antojo | Desayunos sorpresa y detalles en Mediacanoa, Yotoco</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="fuentes/sour-gummy.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fuentes/nunito.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="estilos.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <script type="application/ld+json">
@@ -36,7 +36,7 @@
         gtag('config', 'G-75ZVT92NVH');
     </script>
 </head>
-<body>
+<body data-cat="inicio">
 
     <a class="barra-promo barra-oferta" href="https://wa.me/573147767322?text=Hola%21%20Quiero%20los%20tr%C3%ADos%20corporales%20del%20Black%20Friday.%20%C2%BFQu%C3%A9%20aromas%20tienen%3F" target="_blank" rel="noopener">
         <i class="fas fa-bolt"></i> <strong>¡Llegó el día! Black Friday es hoy:</strong> tríos corporales desde $30.000. <span>¡Pide el tuyo!</span>
@@ -68,32 +68,56 @@
         </div>
     </section>
 
-    <section class="hero hero-inicio">
+    <section class="hero-inicio">
         <div class="hero-content">
-            <span class="etiqueta"><i class="fas fa-heart"></i> Desayunos y detalles</span>
-            <h1>Detalles dulces que <em>enamoran</em></h1>
-            <p class="hero-texto">Regala un detalle que nunca olvidarán: bandejas, cajas, rosas y decoraciones hechas a mano, con un toque único para cada ocasión.</p>
+            <h1>Desayunos sorpresa y detalles hechos a mano</h1>
+            <p class="hero-texto">Bandejas, cajas, ramos y decoraciones para cumpleaños, aniversarios, grados o porque sí. Hacemos domicilios en Mediacanoa, Yotoco.</p>
             <div class="hero-botones">
-                <a href="https://wa.me/573147767322" class="btn-pedido" target="_blank">
-                    <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
-                </a>
-                <a href="#entrega-inmediata" class="btn-secundario"><i class="fas fa-bolt"></i>&nbsp;Entrega inmediata</a>
+                <a href="https://wa.me/573147767322?text=Hola%21%20Quiero%20hacer%20un%20pedido" class="btn-pedido" target="_blank"><i class="fab fa-whatsapp"></i> Pedir por WhatsApp</a>
+                <a href="#entrega-inmediata" class="btn-secundario">Ver lo disponible hoy</a>
             </div>
         </div>
         <div class="hero-fotos">
-            <img src="img/tendencia/tendencia-1.jpeg" alt="Caja de rosas Dulce Antojo" class="foto-a">
-            <img src="img/bandejas/BANDEJA 0.jpg" alt="Bandeja de desayuno sorpresa" class="foto-b">
+            <img src="img/bandejas/bandeja-picada.jpg" alt="Bandeja de desayuno con sándwich, omelet y fruta" class="foto-a" style="object-position: 50% 92%;">
+            <img src="img/tendencia/tendencia-4.jpeg" alt="Caja de rosas rojas" class="foto-b" style="object-position: 50% 78%;">
+            <img src="img/rosas/rosa-1.JPEG" alt="Ramo de rosas amarillas" class="foto-c" loading="lazy" style="object-position: 50% 40%;">
+            <div class="hero-chispas" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
         </div>
     </section>
 
-    <!-- ===== ENTREGA INMEDIATA =====
-         Para agregar un producto, copia un bloque <div class="producto-card producto-inmediato"> ... </div>
-         y cambia la foto, el nombre, el precio y el mensaje de WhatsApp. -->
+    <!-- ===== CATEGORÍAS ===== -->
+    <section class="categorias" id="categorias">
+        <div class="encabezado">
+            <h2 class="titulo">¿Qué quieres regalar?</h2>
+        </div>
+        <div class="cat-grid">
+            <a class="cat" data-cat="bandejas" href="bandeja.html">
+                <img src="img/bandejas/BANDEJA 0.jpg" alt="" loading="lazy">
+                <span><strong>Bandejas</strong><small>Desayunos sorpresa</small></span>
+            </a>
+            <a class="cat" data-cat="cajas" href="cajas.html">
+                <img src="img/cajas/caja-cumpleanos-angel.jpg" alt="" loading="lazy" style="object-position: 50% 30%;">
+                <span><strong>Cajas</strong><small>Regalos armados a tu gusto</small></span>
+            </a>
+            <a class="cat" data-cat="decoraciones" href="decoraciones.html">
+                <img src="img/decoracion/DECORACION 1.jpg" alt="" loading="lazy">
+                <span><strong>Decoraciones</strong><small>Globos y arreglos</small></span>
+            </a>
+            <a class="cat" data-cat="detalles" href="detalles.html">
+                <img src="img/detalles/detalle-8.jpg" alt="" loading="lazy">
+                <span><strong>Detalles</strong><small>Ramos, peluches y más</small></span>
+            </a>
+            <a class="cat" data-cat="alquiler" href="alquiler.html">
+                <img src="img/alquiler/alquiler-2.jpeg" alt="" loading="lazy">
+                <span><strong>Alquiler</strong><small>Decoración para tu fiesta</small></span>
+            </a>
+        </div>
+    </section>
     <!-- ===== BLACK FRIDAY ===== -->
     <section class="oferta-dia" id="oferta">
         <div class="encabezado">
             <span class="etiqueta etiqueta-amarilla"><i class="fas fa-bolt"></i> ¡Llegó el día! Es hoy, es hoy</span>
-            <h2 class="titulo">Black <span class="bf-amarillo">Friday</span></h2>
+            <h2 class="titulo">Black Friday</h2>
             <p class="subtitulo-galeria">Escríbenos y pregunta por los aromas disponibles. Pago de contado, no se fía.</p>
         </div>
         <div class="oferta-grid">
@@ -125,30 +149,14 @@
         </div>
     </section>
 
-    <!-- ===== PROMO GRADOS ===== -->
-    <section class="promo-grados" id="grados">
-        <div class="promo-grados-foto">
-            <img src="img/promo/desayuno-grados-foto.jpg" alt="Desayuno para grados con globo Estamos orgullosos de ti" loading="lazy">
-        </div>
-        <div class="promo-grados-texto">
-            <span class="etiqueta etiqueta-oro"><i class="fas fa-graduation-cap"></i> Temporada de grados</span>
-            <h2>Desayunos para grados <em>personalizados</em></h2>
-            <p>Sorprende a tu graduado con una bandeja de desayuno y un globo burbuja con su nombre o el mensaje que quieras.</p>
-            <ul class="promo-lista">
-                <li><i class="fas fa-check"></i> Bandeja con sándwiches, omelet, fruta y ponqué</li>
-                <li><i class="fas fa-check"></i> Globo burbuja con birrete y mensaje personalizado</li>
-                <li><i class="fas fa-check"></i> Colores a tu gusto</li>
-            </ul>
-            <p class="promo-nota"><i class="fas fa-calendar-check"></i> Reserva con anticipación: los cupos en temporada de grados se llenan rápido.</p>
-            <a href="https://wa.me/573147767322?text=Hola%21%20Quiero%20un%20desayuno%20para%20grados%20personalizado%20%F0%9F%8E%93" class="btn-pedido btn-grande" target="_blank">Reservar por WhatsApp</a>
-        </div>
-    </section>
-
+    <!-- ===== ENTREGA INMEDIATA =====
+         Para agregar un producto, copia un bloque <div class="producto-card producto-inmediato"> ... </div>
+         y cambia la foto, el nombre, el precio y el mensaje de WhatsApp. -->
     <section class="seccion-inmediata" id="entrega-inmediata">
         <div class="encabezado">
-            <span class="etiqueta"><i class="fas fa-bolt"></i> Disponible ya</span>
+            <span class="etiqueta"><i class="fas fa-bolt"></i> Listos para hoy</span>
             <h2 class="titulo">Entrega inmediata</h2>
-            <p class="subtitulo-galeria">Productos listos para entregar hoy mismo, sin esperar a que los preparemos.</p>
+            <p class="subtitulo-galeria">Ya están hechos: los pides hoy y te los llevamos hoy mismo.</p>
         </div>
 
         <div class="galeria galeria-inmediata">
@@ -455,7 +463,7 @@
 
         </div>
 
-        <h3 class="subtitulo-inmediata"><i class="fas fa-wand-magic-sparkles"></i> Maquillaje y cuidado de la piel</h3>
+        <h3 class="subtitulo-inmediata">Maquillaje y cuidado de la piel</h3>
         <div class="galeria galeria-inmediata" id="inmediata-belleza">
             <div class="producto-card producto-inmediato">
                 <span class="insignia-inmediata"><i class="fas fa-bolt"></i> Inmediata</span>
@@ -680,11 +688,30 @@
         </div>
     </section>
 
+
+    <!-- ===== PROMO GRADOS ===== -->
+    <section class="promo-grados" id="grados">
+        <div class="promo-grados-foto">
+            <img src="img/promo/desayuno-grados-foto.jpg" alt="Desayuno para grados con globo Estamos orgullosos de ti" loading="lazy">
+        </div>
+        <div class="promo-grados-texto">
+            <span class="etiqueta etiqueta-oro"><i class="fas fa-graduation-cap"></i> Temporada de grados</span>
+            <h2>Desayunos para grados personalizados</h2>
+            <p>Sorprende a tu graduado con una bandeja de desayuno y un globo burbuja con su nombre o el mensaje que quieras.</p>
+            <ul class="promo-lista">
+                <li><i class="fas fa-check"></i> Bandeja con sándwiches, omelet, fruta y ponqué</li>
+                <li><i class="fas fa-check"></i> Globo burbuja con birrete y mensaje personalizado</li>
+                <li><i class="fas fa-check"></i> Colores a tu gusto</li>
+            </ul>
+            <p class="promo-nota"><i class="fas fa-calendar-check"></i> Reserva con anticipación: los cupos en temporada de grados se llenan rápido.</p>
+            <a href="https://wa.me/573147767322?text=Hola%21%20Quiero%20un%20desayuno%20para%20grados%20personalizado%20%F0%9F%8E%93" class="btn-pedido btn-grande" target="_blank">Reservar por WhatsApp</a>
+        </div>
+    </section>
+
     <section class="seccion-galeria">
         <div class="encabezado">
-            <span class="etiqueta">Nuestra galería</span>
-            <h2 class="titulo">Obras de arte hechas detalle</h2>
-            <p class="subtitulo-galeria">Algunos de los detalles y entregas que hemos creado para nuestros clientes. Haz clic en las fotos para ampliarlas.</p>
+            <h2 class="titulo">Entregas recientes</h2>
+            <p class="subtitulo-galeria">Algunos detalles que hemos entregado. Toca una foto para verla en grande.</p>
         </div>
 
         <div class="galeria-grid">
@@ -715,49 +742,9 @@
         </div>
     </section>
 
-    <div class="encabezado" id="categorias">
-        <span class="etiqueta">Catálogo</span>
-        <h2 class="titulo">Nuestros detalles</h2>
-    </div>
-
-    <section class="galeria">
-        <a href="bandeja.html" class="producto-card categoria-card">
-            <img src="img/bandejas/BANDEJA 0.jpg" alt="Bandejas" loading="lazy">
-            <div class="info-producto">
-                <h3>Bandejas Personalizadas</h3>
-                <span class="ver-mas">Ver diseños <i class="fas fa-arrow-right"></i></span>
-            </div>
-        </a>
-
-        <a href="cajas.html" class="producto-card categoria-card">
-            <img src="img/cajas/CAJA5.jpg" alt="Cajas" loading="lazy">
-            <div class="info-producto">
-                <h3>Cajas de Regalo</h3>
-                <span class="ver-mas">Ver diseños <i class="fas fa-arrow-right"></i></span>
-            </div>
-        </a>
-
-        <a href="decoraciones.html" class="producto-card categoria-card">
-            <img src="img/decoracion/DECORACION 7.jpg" alt="Decoraciones" loading="lazy">
-            <div class="info-producto">
-                <h3>Decoraciones Especiales</h3>
-                <span class="ver-mas">Ver diseños <i class="fas fa-arrow-right"></i></span>
-            </div>
-        </a>
-
-        <a href="alquiler.html" class="producto-card categoria-card">
-            <img src="img/alquiler/alquiler-2.jpeg" alt="Alquiler de Decoraciones" loading="lazy">
-            <div class="info-producto">
-                <h3>Alquiler de Decoraciones</h3>
-                <span class="ver-mas">Ver diseños <i class="fas fa-arrow-right"></i></span>
-            </div>
-        </a>
-    </section>
-
     <!-- ===== CÓMO PEDIR ===== -->
     <section class="seccion-info" id="como-pedir">
         <div class="encabezado">
-            <span class="etiqueta"><i class="fas fa-circle-info"></i> Antes de pedir</span>
             <h2 class="titulo">Cómo pedir</h2>
         </div>
         <div class="info-grid">
@@ -790,7 +777,7 @@
                 <div class="info-icono"><i class="fas fa-location-dot"></i></div>
                 <h3>Dónde estamos</h3>
                 <p>Barrio Hernando García, diagonal a la Farmacia Medisalud.<br>Mediacanoa, Yotoco, Valle del Cauca.</p>
-                <a class="info-enlace" href="https://www.google.com/maps/search/?api=1&query=Farmacia%20Medisalud%2C%20Mediacanoa%2C%20Yotoco%2C%20Valle%20del%20Cauca" target="_blank" rel="noopener">Cómo llegar <i class="fas fa-arrow-right"></i></a>
+                <a class="info-enlace" href="https://www.google.com/maps/search/?api=1&query=Farmacia%20Medisalud%2C%20Mediacanoa%2C%20Yotoco%2C%20Valle%20del%20Cauca" target="_blank" rel="noopener">Cómo llegar</a>
             </div>
         </div>
     </section>
@@ -805,23 +792,36 @@
     </div>
 
     <footer class="pie">
-    <p class="pie-marca">Dulce Antojo</p>
-    <p>Desayunos, detalles y decoraciones hechos con el corazón</p>
-    <div class="pie-redes">
-        <a href="https://wa.me/573147767322" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-        <a href="https://www.instagram.com/dulce._.antojo00/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-        <a href="https://www.tiktok.com/@dulce.antojo897" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+    <div class="pie-contenido">
+        <div class="pie-bloque">
+            <a class="pie-logo" href="index.html"><img src="img/logo.jpeg" alt="" width="52" height="52" loading="lazy"><span class="pie-marca">Dulce Antojo</span></a>
+            <p>Desayunos sorpresa, detalles y decoraciones hechos a mano en Mediacanoa, Yotoco.</p>
+        </div>
+        <div class="pie-bloque">
+            <h3>Pedidos</h3>
+            <a href="https://wa.me/573147767322" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> 314 776 7322</a>
+            <p>Barrio Hernando García, diagonal a la Farmacia Medisalud. Mediacanoa, Yotoco, Valle del Cauca.</p>
+        </div>
+        <div class="pie-bloque">
+            <h3>Síguenos</h3>
+            <div class="pie-redes">
+                <a href="https://wa.me/573147767322" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://www.instagram.com/dulce._.antojo00/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@dulce.antojo897" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
     </div>
-    <p class="pie-copy">&copy; 2026 Dulce Antojo</p>
-    <p class="pie-privacidad">Usamos Google Analytics para saber cuántas personas visitan la página, a qué hora y desde qué ciudad. No guardamos tu nombre ni tu número.</p>
+    <div class="pie-legal">
+        <p class="pie-copy">&copy; 2026 Dulce Antojo</p>
+        <p class="pie-privacidad">Usamos Google Analytics para saber cuántas personas visitan la página, a qué hora y desde qué ciudad. No guardamos tu nombre ni tu número.</p>
+    </div>
 </footer>
 
     <!-- Botón flotante de WhatsApp -->
     <a href="https://wa.me/573147767322?text=Hola!%20Deseo%20más%20información%20sobre%20tus%20detalles" 
-       class="whatsapp-float" 
+       class="whatsapp-float" aria-label="Escríbenos por WhatsApp" 
        target="_blank">
         <i class="fab fa-whatsapp"></i>
-        <span class="tooltip-whatsapp">¡Pide aquí! ✿</span>
     </a>
 
     <script>

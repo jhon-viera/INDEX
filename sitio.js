@@ -19,6 +19,12 @@
         }
     });
 
+    // 1b. Menú en celular: que se vea la página en la que estás
+    var menu = document.querySelector('.menu'), activo = menu && menu.querySelector('.activo');
+    if (activo && menu.scrollWidth > menu.clientWidth) {
+        menu.scrollLeft = activo.offsetLeft - menu.offsetLeft - (menu.clientWidth - activo.offsetWidth) / 2;
+    }
+
     // 2. Videos: solo se reproducen cuando están en pantalla (ahorra datos)
     var videos = document.querySelectorAll('video[data-autoplay]');
     if ('IntersectionObserver' in window && videos.length) {
