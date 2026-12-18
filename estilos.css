@@ -794,6 +794,46 @@ h3 { font-family: var(--f-texto); }
 .producto-card.agotado .precio { text-decoration: line-through; color: var(--uva-suave); }
 .producto-card.agotado .btn-pedido { background: #fff; color: var(--uva); border: 2px solid var(--uva); }
 
+/* 19. ANIMACIÓN DE ENTRADA
+   ========================================= */
+.intro { position: relative; height: 480vh; --nav-h: 66px; }
+.intro-pegado {
+    position: sticky;
+    top: var(--nav-h);
+    height: calc(100vh - var(--nav-h));
+    height: calc(100svh - var(--nav-h));
+    overflow: hidden;
+}
+.intro canvas { display: block; width: 100%; height: 100%; }
+.intro-saltar {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    padding: 8px 16px;
+    border: 1px solid var(--linea);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.9);
+    color: var(--uva);
+    font-weight: 800;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+.intro-cierre {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 8%;
+    display: flex;
+    justify-content: center;
+    padding: 0 var(--gutter);
+    opacity: 0;
+    transform: translateY(16px);
+    pointer-events: none;
+    transition: opacity 0.35s ease, transform 0.35s ease;
+}
+.intro-cierre.visible { opacity: 1; transform: none; pointer-events: auto; }
+.intro-cierre .btn-pedido { max-width: 360px; width: 100%; padding: 15px 20px; font-size: 1rem; }
+
 /* 20. TABLET Y COMPUTADOR
    ========================================= */
 @media (min-width: 700px) {
@@ -857,6 +897,7 @@ h3 { font-family: var(--f-texto); }
 
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    .intro { display: none; }
 }
 
 /* 22. MODO DICIEMBRE
