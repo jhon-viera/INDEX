@@ -84,6 +84,8 @@
 [data-cat="decoraciones"] { --acento: var(--cielo);     --acento-texto: #0a719f; --acento-suave: #e0f4fd; }
 [data-cat="detalles"]     { --acento: var(--limon);     --acento-texto: #8a5f00; --acento-suave: #fff5d2; --sobre-acento: var(--uva); }
 [data-cat="alquiler"]     { --acento: #8a5ae0;          --acento-texto: #6a3dc2; --acento-suave: var(--lavanda); }
+[data-cat="maquillaje"]   { --acento: #c23aa8;          --acento-texto: #a02688; --acento-suave: #fbe7f7; }
+[data-cat="maquillaje"] .galeria { padding-bottom: 16px; }
 
 /* 2. BASE
    ========================================= */
@@ -513,6 +515,8 @@ h3 { font-family: var(--f-texto); }
     text-align: left;
 }
 .subtitulo-inmediata i { display: none; }
+.subtitulo-inmediata a { display: inline-block; margin-left: 10px; padding: 4px 12px; border-radius: 999px; background: #fbe7f7; color: #a02688; font-family: var(--f-texto); font-size: 0.9rem; font-weight: 800; text-decoration: none; vertical-align: middle; }
+.subtitulo-inmediata a:hover { background: #c23aa8; color: #fff; }
 
 /* recogida: solo los primeros 8 hasta tocar "Ver los N productos" (lo hace sitio.js) */
 .seccion-inmediata.recogida .extra-inmediata { display: none; }
@@ -859,7 +863,8 @@ h3 { font-family: var(--f-texto); }
 @media (min-width: 1000px) {
     .hero-inicio { grid-template-columns: 1.15fr 1fr; padding-top: 56px; padding-bottom: 32px; gap: 48px; }
     .galeria { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-    .cat-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .cat-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .cat strong { font-size: 1.22rem; }
     .cat:last-child:nth-child(odd) { grid-column: auto; flex-direction: column; align-items: stretch; }
     .cat:last-child:nth-child(odd) img { width: 100%; aspect-ratio: 1 / 1; }
     .info-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
